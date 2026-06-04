@@ -30,12 +30,18 @@
 
 ## 📊 GitHub Stats
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=spark938&amp;theme=react&amp;hide_border=false&amp;include_all_commits=false&amp;count_private=false" alt="GitHub Stats" />
+<p align="center">
+  <a href="https://github.com/spark938">
+    <img src="https://github-readme-stats.vercel.app/api?username=spark938&theme=react&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub Stats" />
+  </a>
   <br/><br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=spark938&amp;theme=react&amp;hide_border=false" alt="GitHub Streak" />
+  <a href="https://github.com/spark938">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=spark938&theme=react&hide_border=false" alt="GitHub Streak" />
+  </a>
   <br/><br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=spark938&amp;theme=react&amp;hide_border=false&amp;include_all_commits=false&amp;count_private=false&amp;layout=compact" alt="Top Languages" />
-</div>
+  <a href="https://github.com/spark938">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=spark938&theme=react&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages" />
+  </a>
+</p>
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) & Customized -->
